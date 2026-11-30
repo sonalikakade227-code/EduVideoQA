@@ -1,0 +1,9 @@
+# torch is preinstalled on Colab (do not reinstall it there)
+transformers>=4.45
+accelerate
+sentence-transformers>=2.7
+faiss-cpu
+gradio>=5.0,<6
+pillow
+numpy
+# system dependency: ffmpeg + ffprobe (preinstalled on Colab; `apt install ffmpeg` elsewhere)
